@@ -1,0 +1,48 @@
+<html>
+<head>
+    <title>Angry Face</title>
+     <style>
+        canvas{
+            border: 4px solid red;
+        }
+    </style>
+</head>
+<body>
+    <h2>Angry Face</h2>
+    <canvas id="emoji" width="500" height="600"></canvas>
+    <script>
+        var c = document.getElementById('emoji');
+        var ctr = c.getContext('2d');
+
+        ctr.beginPath();
+        ctr.arc(200, 200, 155, 0, 2 * Math.PI);
+        ctr.fillStyle = 'yellow';
+        ctr.fill();
+        ctr.beginPath();
+        ctr.arc(140, 140, 20, 0, 2 * Math.PI);
+        ctr.fillStyle = 'black';
+        ctr.fill();
+        ctr.beginPath();
+        ctr.arc(260,140,20,0,2*Math.PI)
+        ctr.fillstyle='black'
+        ctr.fill();
+        ctr.beginPath();
+        ctr.moveTo(115,100);
+        ctr.lineTo(165,120);
+        ctr.moveTo(285,100);
+        ctr.lineTo(235,120);
+        ctr.lineWidth=6;
+        ctr.stroke();
+        ctr.beginPath();
+        ctr.arc(200,290,62,Math.PI,2*Math.PI);
+        ctr.arc(200, 290, 62, Math.PI,2*Math.PI);
+        ctr.fillStyle = 'red';
+        ctr.fill();
+        ctr.font = "25px Arial";
+        ctr.fillStyle = "black";
+        ctr.fillText("Priyadharshini", 100, 440);
+        ctr.fillText("26013770", 110, 490);
+
+    </script>
+</body>
+</html>
